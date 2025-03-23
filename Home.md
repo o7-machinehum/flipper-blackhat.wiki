@@ -1,4 +1,4 @@
-Hey! This is the main location for all information relating to the flipper blackhat. The Blackhat is undergoing continuous software development, so please understand things are buggy but will improve over time. Here are some repositories and links that are required in the getting started guide below.
+Hey! This is the main location for all information relating to the flipper blackhat. The Blackhat is undergoing continuous software development, so please understand things are buggy but will improve over time. Here are some repositories and links that are required in the Getting Started guide below.
 
 * [Flipper Blackat OS](https://github.com/o7-machinehum/flipper-blackhat-os) - The Linux build for the Blackhat.
   * [Continuous Builds](https://github.com/o7-machinehum/flipper-blackhat-os/actions)
@@ -34,7 +34,7 @@ At this point, you should have a blank serial terminal. Plug the SD card into th
 You should now see a booting Linux kernel and eventually end up with a bash shell. You should be able to execute commands like `ls`, `mkdir` etc... I recommend you play around with the `bh` app. This is used to control the Blackhat from the Flipper App itself.
 
 ## Installing the app
-Using your computer to control the Blackhat is quite silly. This is just for initial testing, development and debugging. When you're in the field, using the Flipper Blackhat App to control the blackhat is recommended.
+Using your computer to control the Blackhat is quite silly. This is just for initial testing, development and debugging. Using the Flipper Blackhat App to control the blackhat is recommended when you're in the field.
 
 Grab the latest release from [here](https://github.com/o7-machinehum/flipper-blackhat-app/releases) (blackhat_vX.fap). Open the qFlipper app...
 
@@ -42,10 +42,10 @@ Grab the latest release from [here](https://github.com/o7-machinehum/flipper-bla
 
 Drag the app into the `SD Card/apps` directory. You should now see the app on your Flipper Zero.
 
-## Config
-So it's important to know there's a fat32 partition on the sdcard image that you sd card you flashed earlier. What that means if you can insert the card into a PC normally and configure files. This directory will get mounted at `/mnt/` in Linux. Inside the 
+# Config
+It's important to know there's a fat32 partition on the sdcard you flashed earlier. If you plug that card into a PC it will mount, and can configure files! This directory will get mounted at `/mnt/` in Linux. You should see a file called [blackhat.conf](https://github.com/o7-machinehum/flipper-blackhat-os/blob/master/package/blackhat/src/blackhat.conf) Moving forward you will be able to do a lot of config through this file.
 
-#### Troubleshooting
+## Troubleshooting
 * Q: I'm only getting the first few lines of Linux output.
 * A: Try a better/different SD card.
   * I have been using Sandisk Ultra or Extreme.
