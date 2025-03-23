@@ -1,4 +1,4 @@
-Hey! This is the main location for all information relating to the flipper blackhat. The Blackhat is undergoing continuous software development, so please understand things are buggy but will improve over time. Here are some repositories and links that are required in the Getting Started guide below.
+This is where you'll find information on using Flipper Blackhat. The Blackhat is undergoing continuous software development, so please understand things are buggy but will improve over time. Important links...
 
 * [Flipper Blackat OS](https://github.com/o7-machinehum/flipper-blackhat-os) - The Linux build for the Blackhat.
   * [Continuous Builds](https://github.com/o7-machinehum/flipper-blackhat-os/actions)
@@ -7,8 +7,8 @@ Hey! This is the main location for all information relating to the flipper black
   * [Releases here](https://github.com/o7-machinehum/flipper-blackhat-app/releases)
 
 # Getting Started
-## Getting your first shell
-First, we will flash the OS to the SD card and then ensure things come up manually with the serial port. Grab the OS build from [here](https://github.com/o7-machinehum/flipper-blackhat-os/actions). Flash this to your SD card using dd...
+## Getting a Shell
+First, we will flash the OS to the SD card to ensure things come up. Grab the OS build from [here](https://github.com/o7-machinehum/flipper-blackhat-os/actions). Flash this to your SD card using dd...
  
 ```
 sudo dd if=~/Downloads/sdcard.img of=/dev/sdX
