@@ -1,10 +1,11 @@
 This is where you'll find information on using Flipper Blackhat. The Blackhat is undergoing continuous software development, so please understand things are buggy but will improve over time. Important links...
 
 * [Flipper Blackat OS](https://github.com/o7-machinehum/flipper-blackhat-os) - The Linux build for the Blackhat.
-  * [Continuous Builds](https://github.com/o7-machinehum/flipper-blackhat-os/actions)
+  * [Continuous Builds](https://github.com/o7-machinehum/flipper-blackhat-os/actions?query=branch%3Amaster)
 * [Flipper Blackhat Hardware](https://github.com/o7-machinehum/flipper-blackhat) - The hardware files.
 * [Flipper App](https://github.com/o7-machinehum/flipper-blackhat-app) - The App that runs on the flipper.
-  * [Releases here](https://github.com/o7-machinehum/flipper-blackhat-app/releases)
+  * [Continuous Builds](https://github.com/o7-machinehum/flipper-blackhat-app/actions?query=branch%3Amaster)
+  * [Release](https://github.com/o7-machinehum/flipper-blackhat-app/releases)
 
 # Getting Started
 ## Getting a Shell
