@@ -8,7 +8,7 @@ This is where you'll find information on using Flipper Blackhat. The Blackhat is
 
 # Getting Started
 ## Getting a Shell
-First, we will flash the OS to the SD card to ensure things come up. Grab the OS build from [here](https://github.com/o7-machinehum/flipper-blackhat-os/actions). Flash this to your SD card using dd...
+First, we will flash the OS to the SD card to ensure things come up. Grab the OS build from [here](https://github.com/o7-machinehum/flipper-blackhat-os/actions?query=branch%3Amaster). Flash this to your SD card using dd...
  
 ```
 sudo dd if=~/Downloads/sdcard.img of=/dev/sdX
@@ -47,5 +47,5 @@ It's important to know there's a fat32 partition on the sdcard you flashed earli
 
 ## Troubleshooting
 * Q: I'm only getting the first few lines of Linux output.
-* A: Try a better/different SD card.
-  * I have been using Sandisk Ultra or Extreme.
+* A: Try a better/different SD card. You need at least a "UHS Class 3 card"
+  * I have been using [Sandisk Extreme.](https://shop.sandisk.com/products/memory-cards/microsd-cards/sandisk-extreme-uhs-i-microsd?sku=SDSQXAF-032G-GN6MA)
