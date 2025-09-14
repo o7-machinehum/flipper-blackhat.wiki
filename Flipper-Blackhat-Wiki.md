@@ -1,5 +1,5 @@
 Welcome to the Flipper Blackhat Wiki! 
-### Important Links
+# Important Links
 * [Our Shop](https://shop.rootkitlabs.com)
 * [Flipper Blackat OS](https://github.com/o7-machinehum/flipper-blackhat-os) - The Linux build for the Blackhat.
   * [Stable Releases](https://github.com/o7-machinehum/flipper-blackhat-os/releases)
@@ -51,11 +51,12 @@ For initial testing, debugging and development you want to use your PC, but in t
 
 Grab the latest release from [here](https://github.com/o7-machinehum/flipper-blackhat-app/releases) (blackhat_vX.fap). Open the qFlipper app...
 ![[qflipper.png]]
+
 Drag the app into the `SD Card/apps` directory. You should now see the app on your Flipper Zero.
 # Installing the Screen
 There is a 20pin FFC connector (J8 on the board) used to connect to the screen. To attach the screen lift up the tab and gently insert the screens ribbon connector and then clamp the tab down. Be conscious of the orientation of the screen shown below.  
 
-![[screen.png|300]]
+![|300](screen.png)
 
 # Running Attacks
 This is will give an overview of possible use. It's important to remember the Flipper Blackhat is a "platform" over a "product". It's designed to be extensible, hackable and a place for your exploits to live rather than a collection of exploits given by myself. But I've enabled a bunch of fun stuff to get you started!
@@ -77,6 +78,7 @@ If you're not familiar with Linux WiFi device you will be soon. They are enumera
 
 ![[radio1.png|300]]
 ![[radio2.png|300]]
+
 Or from the shell...
 ``` 
 # bh wifi dev
@@ -88,6 +90,7 @@ This it telling us we have 2x WiFi device, the 1x internal (2.4Ghz) is wlan0 and
 
 So lets go ahead and connect to WiFi using wlan0, our 2.4Ghz wifi device.
 ![[wifi1.png|300]]
+
 Or from the shell...
 ``` 
 # bh wifi connect wlan0
@@ -95,15 +98,19 @@ Or from the shell...
 
 This can now be tested by pinging google...
 ![[wifi2.png|300]]
+
 This is what a failure looks like.
 ![[wifi3.png|300]]
+
 And success
 ![[wifi4.png|300]]
 ## Running Evil Portal
 Now that we're connected to WiFi, it's possible to run the Evil Portal. Unlike other device the Flipper Blackhat EP will redirect people to the internet after they've entered their credentials. 
 ![[ep.png|300]]
+
 You will then be able to find the AP on your phone/laptop, connect and be greeted with the landing page. When you enter creds you will see them on your Flipper... If you setup Telegram, you will also get a Telegram message! 
 ![[eppass.png|300]]
+
 From the shell...
 ```
 # bh evil_portal start
@@ -143,7 +150,9 @@ data_loader.py	data_thief.py  hello.py  port_scan.py
 First you need to scan for them
 ![[scr1.png|300]]
 ![[scr2.png|300]]
+
 Then you can run them
+
 ![[scr3.png|300]]
 #### data_loader.py
 Moves data from `/mnt/data` to external flash drive (inserted into USB-A port). This can be used to load malware onto a loose drive.
