@@ -44,8 +44,10 @@ It's important to know there's a fat32 partition on the sdcard you flashed earli
 [Video on configuring Telegram](https://youtu.be/kCMcAzZD7hM?si=hgkm8EUlPN-FBblK)
 ## Troubleshooting
 * Q: I'm only getting the first few lines of Linux output.
-* A: Try a better/different SD card. You need at least a "UHS Class 3 card"
-  * I have been using [Sandisk Extreme.](https://shop.sandisk.com/products/memory-cards/microsd-cards/sandisk-extreme-uhs-i-microsd?sku=SDSQXAF-032G-GN6MA)
+```
+### ERROR ### Please RESET the board ###
+```
+* A: Try a better SD card. You need at least a "UHS Class 3 card" I have been using [Sandisk Extreme.](https://shop.sandisk.com/products/memory-cards/microsd-cards/sandisk-extreme-uhs-i-microsd?sku=SDSQXAF-032G-GN6MA)
 # Installing the Flipper Blackhat app
 This is *only* required if you're not using an up to date version of the momentum "dev" firmware. If you're using this, it's included in the build.
 
