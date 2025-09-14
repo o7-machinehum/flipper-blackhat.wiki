@@ -1,4 +1,6 @@
 Welcome to the Flipper Blackhat Wiki! 
+![|400](Blackhat_Stubby.JPG)
+
 # Important Links
 * [Our Shop](https://shop.rootkitlabs.com)
 * [Flipper Blackat OS](https://github.com/o7-machinehum/flipper-blackhat-os) - The Linux build for the Blackhat.
@@ -50,7 +52,7 @@ This is *only* required if you're not using an up to date version of the momentu
 For initial testing, debugging and development you want to use your PC, but in the field you want to use the Flipper Blackhat App.
 
 Grab the latest release from [here](https://github.com/o7-machinehum/flipper-blackhat-app/releases) (blackhat_vX.fap). Open the qFlipper app...
-![[qflipper.png]]
+![|500](qflipper.png)
 
 Drag the app into the `SD Card/apps` directory. You should now see the app on your Flipper Zero.
 # Installing the Screen
@@ -76,8 +78,8 @@ export PASS='my network password'
 ### WiFi Device
 If you're not familiar with Linux WiFi device you will be soon. They are enumerated as wlanX, where X will increment. There is 1x 2.4Ghz radio on the Flipper Blackhat and you may connect any number of additional USB radios. On the app, you can list these out...
 
-![[radio1.png|300]]
-![[radio2.png|300]]
+![|300](radio1.png)
+![|300](radio2.png)
 
 Or from the shell...
 ``` 
@@ -89,7 +91,7 @@ wlan1 -> 2.4GHz / 5GHz
 This it telling us we have 2x WiFi device, the 1x internal (2.4Ghz) is wlan0 and the external USB dongle is 2.4Ghz and 5Ghz. This is important information moving forward.
 
 So lets go ahead and connect to WiFi using wlan0, our 2.4Ghz wifi device.
-![[wifi1.png|300]]
+![|300](wifi1.png)
 
 Or from the shell...
 ``` 
@@ -97,19 +99,19 @@ Or from the shell...
 ```
 
 This can now be tested by pinging google...
-![[wifi2.png|300]]
+![|300](wifi2.png)
 
 This is what a failure looks like.
-![[wifi3.png|300]]
+![|300](wifi3.png)
 
 And success
-![[wifi4.png|300]]
+![|300](wifi4.png)
 ## Running Evil Portal
 Now that we're connected to WiFi, it's possible to run the Evil Portal. Unlike other device the Flipper Blackhat EP will redirect people to the internet after they've entered their credentials. 
-![[ep.png|300]]
+![|300](ep.png)
 
 You will then be able to find the AP on your phone/laptop, connect and be greeted with the landing page. When you enter creds you will see them on your Flipper... If you setup Telegram, you will also get a Telegram message! 
-![[eppass.png|300]]
+![|300](eppass.png)
 
 From the shell...
 ```
@@ -148,12 +150,12 @@ data_loader.py	data_thief.py  hello.py  port_scan.py
 ```
 ### Running Scripts
 First you need to scan for them
-![[scr1.png|300]]
-![[scr2.png|300]]
+![|300](scr1.png)
+![|300](scr2.png)
 
 Then you can run them
 
-![[scr3.png|300]]
+![|300](scr3.png)
 #### data_loader.py
 Moves data from `/mnt/data` to external flash drive (inserted into USB-A port). This can be used to load malware onto a loose drive.
 #### data_thief.py
