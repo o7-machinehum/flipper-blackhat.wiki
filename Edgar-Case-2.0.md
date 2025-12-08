@@ -1,5 +1,3 @@
-# Edgar Case 2.0
-
 The 1.0 case is quite easy to assemble, but the 2.0 case has a few extra parts. You should have received:
 
 * 1× Back Panel  
