@@ -16,7 +16,9 @@ Welcome to the Flipper Blackhat Wiki!
 - [Windows Users](https://youtu.be/1OsOF7jWWm0?si=kSKbNF5xp-LFMPCd)
 - [Linux Users](https://youtu.be/HmP_kvvJSXw?si=vtNUMxQqleULwBI5)
 ## Text Tutorial
-We start by flashing the OS to an SD card. Grab the OS build from [here](https://github.com/o7-machinehum/flipper-blackhat-os/releases). Flash this to your SD card using dd...
+We start by flashing the OS to an SD card. Grab the OS build from [here](https://github.com/o7-machinehum/flipper-blackhat-os/releases). **Note**: The "Armbian" Builds are for use with the Blackpants, if you just want to use the Flipper Blackhat with Flipper Zero take a non-Armbian build.
+
+Flash this to your SD card using dd...
  
 ```
 sudo dd if=~/Downloads/sdcard.img of=/dev/sdX
@@ -49,11 +51,11 @@ It's important to know there's a fat32 partition on the sdcard you flashed earli
 ```
 * A: Try a better SD card. You need at least a "UHS Class 3 card" I have been using [Sandisk Extreme.](https://shop.sandisk.com/products/memory-cards/microsd-cards/sandisk-extreme-uhs-i-microsd?sku=SDSQXAF-032G-GN6MA)
 # Installing the Flipper Blackhat app
-This is *only* required if you're not using an up to date version of the momentum "dev" firmware. If you're using this, it's included in the build.
-
 For initial testing, debugging and development you want to use your PC, but in the field you want to use the Flipper Blackhat App.
 
-Grab the latest release from [here](https://github.com/o7-machinehum/flipper-blackhat-app/releases) (blackhat_vX.fap). Open the qFlipper app...
+The steps below are *only* required if you're not using recent version of [momentum](https://momentum-fw.dev/) "dev" firmware. If you're using Momentun firmware - it's included in the build under GPIO.
+
+Grab the latest release from [here](https://github.com/o7-machinehum/flipper-blackhat-app/releases) (blackhat_vX.fap). Open the [qFlipper](https://docs.flipper.net/zero/qflipper) app on your PC.
 ![|500](qflipper.png)
 
 Drag the app into the `SD Card/apps` directory. You should now see the app on your Flipper Zero.
