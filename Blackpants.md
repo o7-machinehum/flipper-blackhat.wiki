@@ -1,7 +1,7 @@
 ## Blackpants
 The Blackpants are a carrier board for the Flipper Blackhat, removing the requirement for the Flipper Zero. It has a 480x480 screen, adds two additional USB-A ports and full backlit keyboard.
 
-![](Blackpants.jpg)
+![](blackpants.jpg)
 
 ## Installation Guide
 **Failure to read this can result in permanent damage to your Blackpants or Flipper Blackhat. Please read and understand this before proceeding with installation.**
