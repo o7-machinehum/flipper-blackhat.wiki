@@ -24,8 +24,8 @@ The Blackpants are a carrier board for the Flipper Blackhat, removing the requir
 3. After fully inserted, you then push the Flipper Blackhat towards the Blackpants
 ![|500](blackpants-3.jpg)
 
-4. Insert the FFC cable () into the Flipper blackhat and close the small latch
-5. Tighten down the "Holder downer" (5), this sucks the Flipper Blackhat into the Blackpants
+4. Insert the FFC cable (4) into the Flipper Blackhat and close the small latch
+5. Tighten down the "Holder downer" (5) screw, this sucks the Flipper Blackhat into the Blackpants
 ![|500](blackpants-4.jpg)
 
 6. Turn on with power button (9). USB-C (11) to charge, while USB-C (10) for serial port. To get the right SD card image, see software guide below.
