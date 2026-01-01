@@ -12,7 +12,7 @@ The Blackpants are a carrier board for the Flipper Blackhat, removing the requir
 	2. Kapton tape is installed (2)
 	3. FFC Cable (3) is installed properly
 	4. FFC Cable (4) is installed properly
-	5. "Holder downer" (5) is loose is installed properly
+	5. "Holder downer" (5) is loose
 
 
 ![](blackpants-1.jpg)
