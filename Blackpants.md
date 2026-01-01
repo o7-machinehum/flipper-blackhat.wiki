@@ -47,9 +47,9 @@ This means you can `apt-get install` whatever you like! You have access to all o
 ### Software Tools
 After first power on, you will be greeted with a fbcon shell if you can't type anything, the USB pins are not making proper contact with the Flipper Blackhat. Attempt to re-seat it.
 
-It's possible to live your life in fbcon -> but I would suggest using the xorg/i3 environment. You enter this with the `startx` command.
+It's possible to live your life in fbcon but I would suggest using the xorg/i3 environment. You enter this with the `startx` command.
 
-I'm not going to write an extensive guide to using i3, because this is a well used desktop environment in the field. You can find [docs here](https://i3wm.org/docs/userguide.html). I will give a short list of commands / usage below.
+I'm not going to write an extensive guide to using i3, because this is a well used environment. You can find [docs here](https://i3wm.org/docs/userguide.html). I will give a short list of commands / usage below.
 
 Note the command button is the little soldering iron button at the bottom left, next to CTRL.
 
