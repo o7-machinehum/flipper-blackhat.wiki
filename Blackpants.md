@@ -45,7 +45,7 @@ The release is an Armbian build with the follow specs
 This means you can `apt-get install` whatever you like! You have access to all of the Kali Linux tools.
 
 ### Software Tools
-After first power on, you will be greeted with a fbcon shell if you can't type anything -> the USB pins are not making proper contact with the Flipper Blackhat. Attempt to re-seat it.
+After first power on, you will be greeted with a fbcon shell if you can't type anything, the USB pins are not making proper contact with the Flipper Blackhat. Attempt to re-seat it.
 
 It's possible to live your life in fbcon -> but I would suggest using the xorg/i3 environment. You enter this with the `startx` command.
 
