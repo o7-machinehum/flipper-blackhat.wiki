@@ -16,7 +16,7 @@ The Blackpants are a carrier board for the Flipper Blackhat, removing the requir
 
 
 ![](blackpants-1.jpg)
-1. Remove all USB-A dongled from the Flipper Blackhat. **When inserted into the Blackpants, NEVER USE USB-A (7)** USB-A (8) OKAY to use.
+1. Remove all USB-A dongles from the Flipper Blackhat. **When inserted into the Blackpants, NEVER USE USB-A (7)** USB-A (8) OKAY to use.
 2. After inspection you can insert the Flipper Blackhat into the Blackpants. **You do NOT want to apply and lateral force on the USB contact pins (1)**. This is done by inserting at an angle, one it's fully inserted into headers (6) you can push down, enabling contact to the USB contact pins (1)
 
 ![|500](blackpants-2.jpg)
