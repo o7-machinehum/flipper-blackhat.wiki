@@ -4,7 +4,7 @@ Welcome to the Flipper Blackhat Wiki!
 # Important Links
 * [Our Shop](https://shop.rootkitlabs.com)
 * [Flipper Blackat OS](https://github.com/o7-machinehum/flipper-blackhat-os) - The Linux build for the Blackhat.
-  * [Stable Releases](https://github.com/o7-machinehum/flipper-blackhat-os/releases)
+  * [Stable Releases](https://github.com/o7-machinehum/flipper-blackhat-os/releases?q=Buildroot)
   * [Continuous Builds](https://github.com/o7-machinehum/flipper-blackhat-os/actions)
 * [Flipper Blackhat Hardware](https://github.com/o7-machinehum/flipper-blackhat) - The hardware files.
 * [Flipper App](https://github.com/o7-machinehum/flipper-blackhat-app) - The App that runs on the flipper.
