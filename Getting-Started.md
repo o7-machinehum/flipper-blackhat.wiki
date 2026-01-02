@@ -16,7 +16,7 @@ Welcome to the Flipper Blackhat Wiki!
 - [Windows Users](https://youtu.be/1OsOF7jWWm0?si=kSKbNF5xp-LFMPCd)
 - [Linux Users](https://youtu.be/HmP_kvvJSXw?si=vtNUMxQqleULwBI5)
 ## Text Tutorial
-We start by flashing the OS to an SD card. Grab the OS build from [here](https://github.com/o7-machinehum/flipper-blackhat-os/releases). **Note**: The "Armbian" Builds are for use with the Blackpants, if you just want to use the Flipper Blackhat with Flipper Zero take a non-Armbian build.
+We start by flashing the OS to an SD card. Grab the OS build from [here](https://github.com/o7-machinehum/flipper-blackhat-os/releases?q=Buildroot). **Note**: The "Armbian" Builds are for use with the Blackpants, if you just want to use the Flipper Blackhat with Flipper Zero take a non-Armbian build.
 
 Flash this to your SD card using dd...
  
