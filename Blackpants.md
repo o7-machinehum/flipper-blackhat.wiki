@@ -4,12 +4,12 @@ The Blackpants are a carrier board for the Flipper Blackhat, removing the requir
 ![](blackpants.jpg)
 
 ## Installation Guide
-**Failure to read this can result in permanent damage to your Blackpants or Flipper Blackhat. Please read and understand this before proceeding with installation.**
+**Failure to read this can result in permanent damage to your Blackpants or Flipper Blackhat. Please read and understand this before proceeding with installation.** NEVER USE USB-A (7)** USB-A (8) OKAY to use, if you don't understand this keep reading until you do.
 
 ### Blackhat Module Insertion
 1. Perform inspection of the board. Ensure..
 	1. USB Contact pins (1) look alright. They should not be flattened and not be shorted to each other. These are the pins that connect the USB-A on the Flipper Blackhat to the Blackpants
-	2. Kapton tape is installed (2)
+	2. Kapton tape is *NOT* required if you have V1.0
 	3. FFC Cable (3) is installed properly
 	4. FFC Cable (4) is installed properly
 	5. "Holder downer" (5) is loose
