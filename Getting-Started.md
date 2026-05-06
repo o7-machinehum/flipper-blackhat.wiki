@@ -1,7 +1,7 @@
-Welcome to the Flipper Blackhat Wiki! 
-![|400](Blackhat_Stubby.JPG)
+# Getting Started
+This tutorial will help you to get started with the Flipper Blackhat!
 
-# Important Links
+## Important Links
 * [Our Shop](https://shop.rootkitlabs.com)
 * [Flipper Blackat OS](https://github.com/o7-machinehum/flipper-blackhat-os) - The Linux build for the Blackhat.
   * [Stable Releases](https://github.com/o7-machinehum/flipper-blackhat-os/releases?q=Buildroot)
@@ -10,7 +10,7 @@ Welcome to the Flipper Blackhat Wiki!
 * [Flipper App](https://github.com/o7-machinehum/flipper-blackhat-app) - The App that runs on the flipper.
   * [Continuous Builds](https://github.com/o7-machinehum/flipper-blackhat-app/actions?query=branch%3Amaster)
   * [Release](https://github.com/o7-machinehum/flipper-blackhat-app/releases)
-# Getting Started
+
 ## Video tutorials
 **Please Note**: Some minor things have changed since they came out, you may want to use the "releases" section (see above) instead of the continuous builds.
 - [Windows Users](https://youtu.be/1OsOF7jWWm0?si=kSKbNF5xp-LFMPCd)
