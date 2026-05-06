@@ -1,22 +1,18 @@
-# Getting Started
-This tutorial will help you to get started with the Flipper Blackhat!
-
-## Important Links
+# Important Links
 * [Our Shop](https://shop.rootkitlabs.com)
 * [Flipper Blackat OS](https://github.com/o7-machinehum/flipper-blackhat-os) - The Linux build for the Blackhat.
-  * [Stable Releases](https://github.com/o7-machinehum/flipper-blackhat-os/releases?q=Buildroot)
-  * [Continuous Builds](https://github.com/o7-machinehum/flipper-blackhat-os/actions)
+  * [Releases](https://github.com/o7-machinehum/flipper-blackhat-os/releases)
 * [Flipper Blackhat Hardware](https://github.com/o7-machinehum/flipper-blackhat) - The hardware files.
-* [Flipper App](https://github.com/o7-machinehum/flipper-blackhat-app) - The App that runs on the flipper.
-  * [Continuous Builds](https://github.com/o7-machinehum/flipper-blackhat-app/actions?query=branch%3Amaster)
+* [Flipper App](https://github.com/o7-machinehum/flipper-blackhat-app) - The App that runs on the flipper. If you're using momentum firmware, you already have this!
   * [Release](https://github.com/o7-machinehum/flipper-blackhat-app/releases)
 
 ## Video tutorials
 **Please Note**: Some minor things have changed since they came out, you may want to use the "releases" section (see above) instead of the continuous builds.
 - [Windows Users](https://youtu.be/1OsOF7jWWm0?si=kSKbNF5xp-LFMPCd)
 - [Linux Users](https://youtu.be/HmP_kvvJSXw?si=vtNUMxQqleULwBI5)
+
 ## Text Tutorial
-We start by flashing the OS to an SD card. Grab the OS build from [here](https://github.com/o7-machinehum/flipper-blackhat-os/releases?q=Buildroot). **Note**: The "Armbian" Builds are for use with the Blackpants, if you just want to use the Flipper Blackhat with Flipper Zero take "Buildroot" build. Armbian will be available for the Flipper Blackhat + Flipper Zero combo soon!
+We start by flashing the OS to an SD card. Grab the OS build from [here](https://github.com/o7-machinehum/flipper-blackhat-os/releases).
 
 Flash this to your SD card using dd...
  
@@ -24,7 +20,7 @@ Flash this to your SD card using dd...
 sudo dd if=~/Downloads/sdcard.img of=/dev/sdX
 ```
 
-If you're using Windows "win32diskimager" works fine.
+If you're using Windows "win32diskimager" works fine. Google for it :-)
 
 Once the SD card is flashed, navigate to the GPIO app on the Flipper. Select...
 1. "USB-UART Bridge"
@@ -40,6 +36,7 @@ screen /dev/ttyUSB0 115200
 If you're on Windows [Putty](https://www.putty.org/) should work. You should see your device at COMX, set the baud rate to 115200 and connect to it.
 
 At this point, you should have a blank serial terminal. Plug the SD card into the Flipper Blackhat, then plug the Flipper Blackhat into the Flipper. You should see a booting Linux kernel and eventually end up with a bash shell. From there you can execute commands like `ls`, `mkdir` etc... I recommend you play around with the `bh` app. This is used to control the Blackhat from the Flipper App itself.
+
 ## Config
 It's important to know there's a fat32 partition on the sdcard you flashed earlier. If you plug that card into a PC it will mount, and can configure files! This directory will get mounted at `/mnt/` in Linux. You should see a file called [blackhat.conf](https://github.com/o7-machinehum/flipper-blackhat-os/blob/master/package/blackhat/src/blackhat.conf) Moving forward you will be able to do a lot of config through this file.
 
