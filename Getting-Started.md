@@ -6,6 +6,9 @@
 * [Flipper App](https://github.com/o7-machinehum/flipper-blackhat-app) - The App that runs on the flipper. If you're using momentum firmware, you already have this!
   * [Release](https://github.com/o7-machinehum/flipper-blackhat-app/releases)
 
+## Important
+99.99% of people with issues are having them because *there SD card isn't fast enough*. "San Disk Extreme" is known working. People have reported issues with "San Disk Ultra", but I have gotten them to work. Lexar will not work, anything from aliexpress will certainly not work, anything else is "unknown".
+
 ## Video tutorials
 **Please Note**: Some minor things have changed since they came out, you may want to use the "releases" section (see above) instead of the continuous builds.
 - [Windows Users](https://youtu.be/1OsOF7jWWm0?si=kSKbNF5xp-LFMPCd)
